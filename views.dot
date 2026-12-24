@@ -1,0 +1,7 @@
+digraph v {
+rankdir=LR; graph [nodesep=0.09,ranksep=0.43,margin=0.02,dpi=300]; node [fontname="Times New Roman, Liberation Serif",fontsize=14,color="#000000",penwidth=0.8,shape=ellipse,style=filled,fillcolor="white",height=0.41,margin="0.07,0.03"];edge [arrowsize=0.65,color="#000000"]
+a[label="Гость"]; b[label="Бариста"]; c[label="Управляющий"]; d[label="Франчайзи"];
+node [shape=box,style=solid,fillcolor="white",width=3.85]
+A[label="Выбрать напитки и время,\nпроверить статус или отменить"];B[label="Открыть очередь, отметить\nприготовление и выдачу"];C[label="Обновить стоп-лист, задать\nлимит чашек на интервал"];D[label="Сравнить часы пик, оценить\nзадержки и выгрузить отчёт"]
+a->A;b->B;c->C;d->D
+}

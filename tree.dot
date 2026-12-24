@@ -1,0 +1,7 @@
+digraph v {
+graph [nodesep=0.16,ranksep=0.25,margin=0.02,dpi=300]; node [fontname="Times New Roman, Liberation Serif",fontsize=14,color="#000000",penwidth=0.8,shape=box,style=solid,height=0.44,margin="0.11,0.04"];edge [arrowsize=0.68,color="#000000"];
+root[label="Все пользователи\nВход и просмотр меню"]
+client[label="Гость\nСвои заказы"]; staff[label="Команда кофейни\nСводка по загрузке точки"];
+adm[label="Бариста\nОчередь заказов"]; train[label="Управляющий\nМеню и лимиты"];boss[label="Франчайзи\nОтчёты за период"];
+root->{client staff};staff->{adm train boss}
+}
